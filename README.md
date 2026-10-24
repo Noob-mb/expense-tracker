@@ -62,23 +62,9 @@ npm run setup:db
 
 ---
 
-### 3. Configure Backend Environment
 
-```bash
-cd backend
-cp .env.example .env
-```
 
-Edit `.env`:
-```env
-PORT=5000
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=expense_tracker
-DB_USER=postgres
-DB_PASSWORD=your_actual_password
-FRONTEND_URL=http://localhost:3000
-```
+
 
 ---
 
